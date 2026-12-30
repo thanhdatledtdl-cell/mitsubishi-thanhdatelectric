@@ -1,0 +1,16 @@
+Khoa,Gia_tri
+DOMAIN,mitsubishi.thanhdatelectric.com
+BRAND,Mitsubishi Electric
+HOTLINE,0919931213
+HOTLINE_PHU,0986474671
+EMAIL_CHU,thanhdatledtdl@gmail.com
+SHEET_DB_NAME,WEB_MITSUBISHI_THANHDATELECTRIC_DB
+SHEET_DB_ID,
+GITHUB_OWNER,thanhdatledtdl-cell
+GITHUB_REPO_NAME,mitsubishi-thanhdatelectric
+GITHUB_REPO,thanhdatledtdl-cell/mitsubishi-thanhdatelectric
+GITHUB_BRANCH,main
+GITHUB_PAGES_URL,https://thanhdatledtdl-cell.github.io/mitsubishi-thanhdatelectric/
+R2_BUCKET,tdl-images
+R2_PREFIX,kho-anh-tdl/mitsubishi-thanhdatelectric/
+R2_PUBLIC_BASE,
